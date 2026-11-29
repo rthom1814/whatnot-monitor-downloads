@@ -2,7 +2,7 @@
 
 Whatnot Monitor is a Windows desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
 
-**Current version: 1.0.0-rc.2 — release candidate for testing.** This version is still undergoing validation before a stable release.
+**Current version: 1.0.0-rc.3 — release candidate for testing.** This version is still undergoing validation before a stable release.
 
 ## What you can do
 
@@ -29,7 +29,7 @@ The app is supplied as one EXE. You do not need to install Python or download a 
 
 ## Download and open
 
-[Download 1.0.0-rc.2 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v1.0.0-rc.2/WhatnotMonitor-1.0.0-rc.2.exe) · [Release notes and downloads](https://github.com/rthom1814/whatnot-monitor-downloads/releases)
+[Download 1.0.0-rc.3 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v1.0.0-rc.3/WhatnotMonitor-1.0.0-rc.3.exe) · [Release notes and downloads](https://github.com/rthom1814/whatnot-monitor-downloads/releases)
 
 1. Download the EXE using the link above or the release page.
 2. Save it in a folder where you want to keep the app.
@@ -51,7 +51,7 @@ For activation or computer-transfer help, contact the app owner through the lice
 The wizard walks you through your browser, MuMu, account confirmation, optional connections, and monitoring preferences. You can reopen it under **Settings → Connections → Setup Wizard**.
 
 1. **Connect your browser.** Use the wizard to open the included extension folder. In your browser's Extensions page, enable **Developer mode**, choose **Load unpacked**, and select that folder. Open **Whatnot Monitor Bridge**, enter the connection details shown by the app, and select **Save & connect**. Keep the extension folder in its permanent location.
-2. **Prepare MuMu.** Start your chosen instance, open Whatnot, and sign in. Follow the wizard's emulator and computer settings guidance.
+2. **Prepare MuMu.** Start your chosen instance, open Whatnot, and sign in. The MuMu Install step automatically finds the running installation and connects; select an instance if several are available. If needed, use **Detect MuMu** to retry or **Choose adb.exe** to select the executable supplied with MuMu. The selected path updates immediately, even if connection fails. Follow the wizard's emulator and computer settings guidance.
 3. **Confirm your account.** Use the same Whatnot account in MuMu and the paired browser profile.
 4. **Choose optional connections.** Gmail and Discord monitoring can be skipped and configured later.
 5. **Review your preferences.** Choose monitoring limits, a schedule, and any breaks you want.
