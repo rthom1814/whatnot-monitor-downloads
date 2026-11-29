@@ -1,2 +1,110 @@
-# whatnot-monitor-downloads
-Official Whatnot Monitor downloads and customer setup guide. Source code is not included.
+# Whatnot Monitor
+
+Whatnot Monitor is a Windows desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
+
+**Current version: 1.0.0-rc.2 — release candidate for testing.** This version is still undergoing validation before a stable release.
+
+## What you can do
+
+- View monitoring activity in Full or Compact view.
+- Set monitoring preferences, browser tab limits, daily run times, and breaks.
+- Review saved giveaway wins and order history from Whatnot purchase reports.
+- Organize followed and blocked hosts.
+- Optionally connect Gmail for order and shipment updates.
+- Optionally configure Discord monitoring commands and alerts.
+
+Recorded activity does not guarantee a giveaway entry remains eligible or that you will win. Dashboard wins come from purchase history; activity counts are not guaranteed counts of unique giveaways. Use is subject to Whatnot's rules. Review its current rules before using monitoring or entry features.
+
+## Before you begin
+
+You will need:
+
+- A Windows PC with English OCR available.
+- MuMu with Whatnot installed and signed in.
+- Brave, Chrome, or Edge, signed in to the same Whatnot account as MuMu. Brave is recommended and is the browser tested with this app.
+- Internet access and a valid Whatnot Monitor license.
+- Access to the Discord licensing channel provided with your subscription.
+
+The app is supplied as one EXE. You do not need to install Python or download a separate dependency package. MuMu and your browser are installed separately.
+
+## Download and open
+
+[Download 1.0.0-rc.2 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v1.0.0-rc.2/WhatnotMonitor-1.0.0-rc.2.exe) · [Release notes and downloads](https://github.com/rthom1814/whatnot-monitor-downloads/releases)
+
+1. Download the EXE using the link above or the release page.
+2. Save it in a folder where you want to keep the app.
+3. Open the EXE and follow the first-launch screens.
+
+The app prepares its included components automatically. Your settings and history are saved separately from the EXE.
+
+## Activate your license
+
+1. In the activation window, select **Copy Code**.
+2. Select **Open Licensing Channel** and use `/activate` with your machine code.
+3. Copy the license ID returned privately by Goon Bot.
+4. Paste it into the activation window and select **Verify License**.
+
+For activation or computer-transfer help, contact the app owner through the licensing channel. Keep your license ID private.
+
+## Complete the Setup Wizard
+
+The wizard walks you through your browser, MuMu, account confirmation, optional connections, and monitoring preferences. You can reopen it under **Settings → Connections → Setup Wizard**.
+
+1. **Connect your browser.** Use the wizard to open the included extension folder. In your browser's Extensions page, enable **Developer mode**, choose **Load unpacked**, and select that folder. Open **Whatnot Monitor Bridge**, enter the connection details shown by the app, and select **Save & connect**. Keep the extension folder in its permanent location.
+2. **Prepare MuMu.** Start your chosen instance, open Whatnot, and sign in. Follow the wizard's emulator and computer settings guidance.
+3. **Confirm your account.** Use the same Whatnot account in MuMu and the paired browser profile.
+4. **Choose optional connections.** Gmail and Discord monitoring can be skipped and configured later.
+5. **Review your preferences.** Choose monitoring limits, a schedule, and any breaks you want.
+6. **Check setup and finish.** Resolve any failed checks using the help shown in the wizard.
+
+Finishing setup does not start monitoring. Select **Start** when you are ready.
+
+## Everyday use
+
+- Keep MuMu, Whatnot, and the paired browser running while monitoring.
+- Use **Start**, **Pause**, and **Stop** to control activity. **F8** pauses when the desktop app is focused.
+- Pause before navigating MuMu manually or changing monitoring settings.
+- Review the Dashboard for activity, saved wins, and order status. Use **Refresh today's wins** to request an updated purchase report.
+- Use the **Followed Hosts** tab to review lists and run selected Follow or Unfollow actions.
+- Adjust preferences under **Settings**. Review the in-app explanation before choosing a tab mode.
+
+If the app pauses with an error, read the displayed reason, correct the problem, and resume when ready. A scheduled run requires the app and its connections to remain available; closing the app stops its work.
+
+## Optional Gmail tracking
+
+Gmail tracking adds recognized Whatnot giveaway order, shipping, and delivery information to your Dashboard. Read the in-app privacy notice before connecting. A dedicated Gmail account for Whatnot emails is recommended.
+
+Enter credentials only in **Settings → Accounts → Gmail**, using a Google App Password. Gmail access is broader than the app's Whatnot sender filter. After successfully saving recognized information, the scanner marks the processed message as read and archives it to **All Mail**.
+
+Gmail credentials are stored in Windows Credential Manager. Email parsing and imported records stay on your computer; Gmail syncing connects directly to Google. You can pause scanning in the app or revoke the App Password through your Google account.
+
+## Your settings and history
+
+The packaged app saves settings, history, and window preferences under:
+
+```text
+%LOCALAPPDATA%\Whatnot Monitor
+```
+
+Replacing the EXE does not require deleting this folder. Keep a backup before moving computers or making major changes. Use the backup options under **Settings → Data & History** for supported history backups. Contact support before migrating an older installation.
+
+Do not share your entire app data folder. It can contain private settings, license information, connection details, and personal history. Never post passwords, bot tokens, license IDs, or pairing codes in public support messages.
+
+## Updates
+
+If an update notice appears, read its release notes and select **Get Update** to open the provided download page. Downloading an update does not install it automatically.
+
+Close the app before replacing the EXE, then open the new version. Follow any extension update instructions included with that release. A required update must be installed before monitoring can continue.
+
+## Troubleshooting and support
+
+| Problem | What to check |
+| --- | --- |
+| License will not activate | Check your internet connection and pasted license ID, then contact the licensing channel if it still fails. |
+| Browser is disconnected | Open the paired browser profile and check that Whatnot Monitor Bridge is enabled and connected. Review the wizard's connection details. |
+| MuMu check fails | Start the selected MuMu instance, sign in to Whatnot, and leave Whatnot open before checking again. |
+| Purchase report is waiting | Look for a browser download prompt, sign-in request, or unfinished export. Complete it before retrying. |
+| Gmail updates are missing | Check the scanner status and Review log. Confirm the saved account and sender settings in the app. |
+| Monitoring has paused | Read the reason shown in the app. Check the browser, MuMu, and any sign-in or verification prompts before resuming. |
+
+For help, contact the app owner through your existing Discord licensing channel. Include the app version, the exact error message, and what you were doing when it occurred. Share screenshots only after removing personal details.
