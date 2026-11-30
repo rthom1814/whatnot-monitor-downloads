@@ -2,7 +2,7 @@
 
 Whatnot Monitor is a Windows desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
 
-**Current version: 1.0.0-rc.3 — release candidate for testing.** This version is still undergoing validation before a stable release.
+**Current version: 1.1.0-rc.1 — release candidate for testing.** This version is still undergoing validation before a stable release.
 
 ## What you can do
 
@@ -29,7 +29,7 @@ The app is supplied as one EXE. You do not need to install Python or download a 
 
 ## Download and open
 
-[Download 1.0.0-rc.3 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v1.0.0-rc.3/WhatnotMonitor-1.0.0-rc.3.exe) · [Release notes and downloads](https://github.com/rthom1814/whatnot-monitor-downloads/releases)
+[Download 1.1.0-rc.1 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v1.1.0-rc.1/WhatnotMonitor-1.1.0-rc.1.exe) · [Release notes and downloads](https://github.com/rthom1814/whatnot-monitor-downloads/releases)
 
 1. Download the EXE using the link above or the release page.
 2. Save it in a folder where you want to keep the app.
@@ -65,7 +65,7 @@ Finishing setup does not start monitoring. Select **Start** when you are ready.
 - Use **Start**, **Pause**, and **Stop** to control activity. **F8** pauses when the desktop app is focused.
 - Pause before navigating MuMu manually or changing monitoring settings.
 - Review the Dashboard for activity, saved wins, and order status. Use **Refresh today's wins** to request an updated purchase report.
-- Use the **Followed Hosts** tab to review lists and run selected Follow or Unfollow actions.
+- Use the **Hosts** tab to review lists and run selected Follow or Unfollow actions.
 - Adjust preferences under **Settings**. Review the in-app explanation before choosing a tab mode.
 
 If the app pauses with an error, read the displayed reason, correct the problem, and resume when ready. A scheduled run requires the app and its connections to remain available; closing the app stops its work.
