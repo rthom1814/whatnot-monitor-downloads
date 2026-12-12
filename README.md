@@ -1,8 +1,16 @@
 # Whatnot Monitor
 
-Whatnot Monitor is a Windows desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
+Whatnot Monitor is a desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
 
 **Current Windows version: 2.10.0-dev.1 — preview for testing.** Automated and isolated interface checks passed. Sustained live monitoring validation of this build is still pending.
+
+## Mac release candidate
+
+**Apple silicon Mac: 2.10.0-rc.1**, with Bridge 0.1.71. This carries the features of the Windows 2.10.0-dev.1 preview.
+
+[Download the Mac DMG](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v2.10.0-rc.1/WhatnotMonitor-2.10.0-rc.1-macOS-arm64.dmg) · [Mac release notes and setup guide](https://github.com/rthom1814/whatnot-monitor-downloads/releases/tag/v2.10.0-rc.1)
+
+Targets Apple silicon Macs running macOS 26 or later. Open the DMG and drag Whatnot Monitor.app into Applications. Native build and packaged checks passed; live MuMu/Whatnot monitoring on the recipient's Mac remains pending. The instructions below describe Windows; use the Mac setup guide on the linked release for Mac installation.
 
 ## What you can do
 
@@ -31,7 +39,7 @@ The app is supplied as one EXE. You do not need to install Python or download a 
 
 [Download 2.10.0-dev.1 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v2.10.0-dev.1/WhatnotMonitor-2.10.0-dev.1.exe) · [Release notes and downloads](https://github.com/rthom1814/whatnot-monitor-downloads/releases/tag/v2.10.0-dev.1)
 
-This release updates Windows only. Existing Mac downloads remain on their separate release pages.
+Windows and Mac downloads have separate release pages; see the Mac candidate above.
 
 1. Download the EXE using the link above or the release page.
 2. Save it in a folder where you want to keep the app.
