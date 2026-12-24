@@ -2,7 +2,7 @@
 
 Whatnot Monitor is a Windows desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
 
-**Current Windows version: 2.11.0-dev.2 — development preview for testing.** Automated and isolated interface checks passed. Live monitoring acceptance with multiple configured devices and accounts remains pending.
+**Current Windows version: 2.21.0-rc.1 — release candidate.** The EXE is signed by **Roy Thomas**. Fresh installs use Everyday discovery with Followed Hosts, Recommended Pacing, 8 Streams, and Day Shift with automatic start off.
 
 ## Mac release candidate
 
@@ -38,7 +38,7 @@ The app is supplied as one EXE. You do not need to install Python or download a 
 
 ## Download and open
 
-[Download 2.11.0-dev.2 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v2.11.0-dev.2/WhatnotMonitor-2.11.0-dev.2.exe) · [Release notes and downloads](https://github.com/rthom1814/whatnot-monitor-downloads/releases/tag/v2.11.0-dev.2)
+[Download 2.21.0-rc.1 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v2.21.0-rc.1/WhatnotMonitor-2.21.0-rc.1.exe) · [Release notes and checksums](https://github.com/rthom1814/whatnot-monitor-downloads/releases/tag/v2.21.0-rc.1)
 
 This release updates Windows only. Existing Mac downloads remain on their separate release pages.
 
@@ -127,7 +127,7 @@ Do not share your entire app data folder. It can contain private settings, licen
 
 If an update notice appears, read its release notes and select **Get Update** to open the provided download page. Downloading an update does not install it automatically.
 
-Close the app before running the new EXE and follow its installation prompts. This release includes **Whatnot Monitor Bridge 0.1.71**. After the new app prepares its components, open the paired browser's Extensions page and select **Reload** on Whatnot Monitor Bridge. Confirm the app reports a connected browser before starting monitoring. Keep the permanent extension folder in place. A required update must be installed before monitoring can continue.
+Close the app before running the new EXE and follow its installation prompts. This Windows release includes **Whatnot Monitor Bridge 0.1.93**. After the new app prepares its components, open the paired browser's Extensions page and select **Reload** on Whatnot Monitor Bridge. Confirm the app reports a connected browser before starting monitoring. Keep the permanent extension folder in place. A required update must be installed before monitoring can continue.
 
 ## Troubleshooting and support
 
