@@ -1,8 +1,8 @@
-# Whatnot Monitor
+# Givvy Goons Monitor
 
-Whatnot Monitor is a Windows desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
+Givvy Goons Monitor is a Windows desktop companion for managing Whatnot livestream monitoring with MuMu and your browser. View activity, manage followed hosts, and keep giveaway order and shipment information together on your Dashboard.
 
-**Current Windows version: 2.21.0-rc.1 — release candidate.** The EXE is signed by **Roy Thomas**. Fresh installs use Everyday discovery with Followed Hosts, Recommended Pacing, 8 Streams, and Day Shift with automatic start off.
+**Current Windows release candidate — 2.22.0-rc.1.** New installations include the 5 Streams and 8 Streams limits and the Day Shift and Night Shift schedules. Existing installations keep their saved presets.
 
 ## Mac release candidate
 
@@ -15,7 +15,7 @@ Targets Apple silicon Macs running macOS 26 or later. Open the DMG and drag What
 ## What you can do
 
 - View monitoring activity in Full or Compact view.
-- Set monitoring preferences, browser tab limits, daily run times, and breaks.
+- Set browser tab limits, schedules, and breaks. Each pacing preset can have its own jitter for opening a giveaway, entering, leaving, and returning to a host.
 - Review saved giveaway wins and order history from Whatnot purchase reports.
 - Organize followed and blocked hosts.
 - Optionally connect Gmail for order and shipment updates.
@@ -31,14 +31,14 @@ You will need:
 - A Windows PC with English OCR available.
 - MuMu with Whatnot installed and signed in.
 - Brave, Chrome, or Edge, signed in to the same Whatnot account as MuMu. Brave is recommended and is the browser tested with this app.
-- Internet access and a valid Whatnot Monitor license.
+- Internet access and a valid Givvy Goons Monitor license.
 - Access to the Discord licensing channel provided with your subscription.
 
 The app is supplied as one EXE. You do not need to install Python or download a separate dependency package. MuMu and your browser are installed separately.
 
 ## Download and open
 
-[Download 2.21.0-rc.1 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v2.21.0-rc.1/WhatnotMonitor-2.21.0-rc.1.exe) · [Release notes and checksums](https://github.com/rthom1814/whatnot-monitor-downloads/releases/tag/v2.21.0-rc.1)
+[Download 2.22.0-rc.1 for Windows](https://github.com/rthom1814/whatnot-monitor-downloads/releases/download/v2.22.0-rc.1/GivvyGoonsMonitor-2.22.0-rc.1.exe) · [Release notes and checksums](https://github.com/rthom1814/whatnot-monitor-downloads/releases/tag/v2.22.0-rc.1)
 
 This release updates Windows only. Existing Mac downloads remain on their separate release pages.
 
@@ -61,7 +61,7 @@ For activation or computer-transfer help, contact the app owner through the lice
 
 The wizard walks you through your browser, MuMu, account confirmation, optional connections, and monitoring preferences. You can reopen it under **Settings → Connections → Setup Wizard**.
 
-1. **Connect your browser.** Use the wizard to open the included extension folder. In your browser's Extensions page, enable **Developer mode**, choose **Load unpacked**, and select that folder. Open **Whatnot Monitor Bridge**, enter the connection details shown by the app, and select **Save & connect**. Keep the extension folder in its permanent location.
+1. **Connect your browser.** Use the wizard to open the included extension folder. In your browser's Extensions page, enable **Developer mode**, choose **Load unpacked**, and select that folder. Open **Givvy Goons Monitor Bridge**, enter the connection details shown by the app, and select **Save & connect**. Keep the extension folder in its permanent location.
 2. **Prepare MuMu.** Start your chosen instance, open Whatnot, and sign in. The MuMu Install step automatically finds the running installation and connects; select an instance if several are available. If needed, use **Detect MuMu** to retry or **Choose adb.exe** to select the executable supplied with MuMu. The selected path updates immediately, even if connection fails. Follow the wizard's emulator and computer settings guidance.
 3. **Confirm your account.** Use the same Whatnot account in MuMu and the paired browser profile.
 4. **Choose optional connections.** Gmail and Discord monitoring can be skipped and configured later.
@@ -127,14 +127,14 @@ Do not share your entire app data folder. It can contain private settings, licen
 
 If an update notice appears, read its release notes and select **Get Update** to open the provided download page. Downloading an update does not install it automatically.
 
-Close the app before running the new EXE and follow its installation prompts. This Windows release includes **Whatnot Monitor Bridge 0.1.93**. After the new app prepares its components, open the paired browser's Extensions page and select **Reload** on Whatnot Monitor Bridge. Confirm the app reports a connected browser before starting monitoring. Keep the permanent extension folder in place. A required update must be installed before monitoring can continue.
+Close the app before running the new EXE and follow its installation prompts. This Windows release includes **Givvy Goons Monitor Bridge 0.1.118**. After the new app prepares its components, open the paired browser's Extensions page and select **Reload** on Givvy Goons Monitor Bridge. Confirm the app reports a connected browser before starting monitoring. Keep the permanent extension folder in place. A required update must be installed before monitoring can continue.
 
 ## Troubleshooting and support
 
 | Problem | What to check |
 | --- | --- |
 | License will not activate | Check your internet connection and pasted license ID, then contact the licensing channel if it still fails. |
-| Browser is disconnected | Open the paired browser profile and check that Whatnot Monitor Bridge is enabled and connected. Review the wizard's connection details. |
+| Browser is disconnected | Open the paired browser profile and check that Givvy Goons Monitor Bridge is enabled and connected. Review the wizard's connection details. |
 | MuMu check fails | Start the selected MuMu instance, sign in to Whatnot, and leave Whatnot open before checking again. |
 | Purchase report is waiting | Look for a browser download prompt, sign-in request, or unfinished export. Complete it before retrying. |
 | Gmail updates are missing | Check the scanner status and Review log. Confirm the saved account and sender settings in the app. |
